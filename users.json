@@ -1,0 +1,98 @@
+[
+  {
+    "name": "AKHMETOVA",
+    "email": "aisulu-0077@mail.ru",
+    "password": "$2y$10$6BWEPvKPxP80fZJR/VNtyuVnYzmmz0Oy723OviI6wgNIq5CL/9dFC",
+    "role": "admin"
+  },
+  {
+    "name": "Jin",
+    "email": "a@gmail.com",
+    "password": "$2y$10$q4x1QdUYog9vQ6CnNElpJeeyesH74hg9GfUZaKRw6AbvlaH8Cpn9m",
+    "role": "user"
+  },
+  {
+    "name": "tetgtd",
+    "email": "c@gmail.com",
+    "password": "$2y$10$kfbVNlwz6NyMdKPDcLxpaOD1vGXaO1cgHaLfMqZ1g9jPAWVSjfhSy",
+    "role": "user"
+  },
+  {
+    "name": "tetgtd",
+    "email": "d@gmail.com",
+    "password": "$2y$10$/1t9H5dNdGrjsQa8EXnR8Oz/GAbHf7eUnlDK57AmP4hCuE642KtPe",
+    "role": "user"
+  },
+  {
+    "name": "Jin",
+    "email": "e@gmail.com",
+    "password": "$2y$10$ACw9YQyt6WNF611EngpGieUhmbJQmve3I8HduwfqEKjMepzkF/ZyK",
+    "role": "user"
+  },
+  {
+    "name": "AKHMETOVA",
+    "email": "z@gmail.com",
+    "password": "$2y$10$NTbMKdFa.Tir5aTkrzymme9dr.jgT/aX7KtrER5lGAfFaR6QweRMK",
+    "role": "user"
+  },
+  {
+    "name": "ывуакпер",
+    "email": "l@gmail.com",
+    "password": "$2y$10$ETy/5WNedsd/fiSwVVAdDePyn2J.FMEhrcxQVXYfJGXZyUetxJgj6",
+    "role": "user"
+  },
+  {
+    "name": "ывуакпер",
+    "email": "ll@gmail.com",
+    "password": "$2y$10$1yCDtWTz4zRGqvpKh7Cajuq.cmILthwOjxB4hcHNoPdhe3bFa0XRm",
+    "role": "user"
+  },
+  {
+    "name": "выавп",
+    "email": "lll@gmail.com",
+    "password": "$2y$10$EnOxHHgbp2JVhg.Ud/E3aepVcox5ShwirFWVYzO4nW27yi/uHPFm6",
+    "role": "user"
+  },
+  {
+    "name": "выавп",
+    "email": "aa@gmail.com",
+    "password": "$2y$10$PQTJaDA87C3U44UY561YTu36.LCQeY1Cj0qBBJC/zd/2eu6pGPC2m",
+    "role": "user"
+  },
+  {
+    "name": "выавп",
+    "email": "bb@gmail.com",
+    "password": "$2y$10$MMXYcB.qKd4iN75g/CTqDuJRY6M7aL/1aPD28FU4wSLprJgA86a8.",
+    "role": "user"
+  },
+  {
+    "name": "rvgbhn",
+    "email": "aisulu0077000@gmail.com",
+    "password": "$2y$10$dvI3pyXCJYKQEpX831BFXur/.UkUYrFcX0os.xwV8oZpdnvclQw6e",
+    "role": "user"
+  },
+  {
+    "name": "rvgbhn",
+    "email": "aisulbgnhju0077@gmail.com",
+    "password": "$2y$10$2pEce32OksS16LOQuiqhJeLe/zG57tX5XhMCrDwFCRX7H/nO3t81K",
+    "role": "user"
+  },
+  {
+    "name": "tetgtd",
+    "email": "bx@ebdh.com",
+    "password": "$2y$10$m2w/N4ZSqXp5.VBNvQyENOcpz4rQQ.uuFmrhR.isQBLQykDJNSC92",
+    "role": "user"
+  },
+  {
+    "name": "AKHMETOVA",
+    "email": "aisulu-0077@gmail.ru",
+    "password": "$2y$10$G2PHCIGh3CyuZY50EHI1beD8TQFq8U4eL9lWLOYAqTVcYpgiyOAIy",
+    "role": "user"
+  },
+  {
+    "name": "dfghjk",
+    "email": "a@mail.ru",
+    "password": "$2y$10$w705m.HlW3lj68pnwE1oNuKD/Ef1h9lZwZIBew6i0q2fuMGjUlGOa",
+    "role": "admin"
+  }
+]
